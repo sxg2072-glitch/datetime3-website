@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Show Date and Time</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+    #datetime {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Get Current Date and Time</h1>
+  <button onclick="showDateTime()">Show Date and Time</button>
+  <div id="datetime"></div>
+
+  <script>
+    function showDateTime() {
+      const now = new Date();
+      const formatted = now.toLocaleString(); // e.g., "8/21/2025, 10:35:00 AM"
+      document.getElementById('datetime').textContent = "Current Date and Time: " + formatted;
+    }
+  </script>
+
+</body>
+</html>
